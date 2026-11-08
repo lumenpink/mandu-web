@@ -16,3 +16,8 @@ pub fn run_web() {
 pub fn package_name() -> &'static str {
     env!("CARGO_PKG_NAME")
 }
+
+/// Retorna a versão canônica do pacote web
+pub fn package_version() -> &'static str {
+    env!("CARGO_PKG_VERSION")
+}

@@ -1,6 +1,6 @@
 [package]
 name = "mandu-web"
-version = "0.1.0-dev.3+20261108.73f6117"
+version = "0.1.0-dev.4+20261108.c5318bc"
 edition = "2024"
 license = "GPL-3.0"
 authors = ["Lúmen"]
