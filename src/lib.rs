@@ -1,6 +1,9 @@
+//! Cliente Web do Mandu compilado em WebAssembly via Dioxus 0.7.
+
 use dioxus::prelude::*;
 use mandu_mobile::App;
 
+/// Componente raiz da aplicação web do Mandu
 #[component]
 pub fn WebApp() -> Element {
     rsx! {
@@ -8,6 +11,7 @@ pub fn WebApp() -> Element {
     }
 }
 
+/// Ponto de entrada de execução web no navegador
 pub fn run_web() {
     dioxus::launch(WebApp);
 }
