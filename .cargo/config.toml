@@ -1,6 +1,9 @@
 [registries.gambi]
 index = "sparse+https://gambi.2lp.in/api/packages/lumen/cargo/"
 
+[patch.gambi]
+mandu-mobile = { path = "../mandu-mobile" }
+
 [target.x86_64-unknown-linux-gnu]
 rustflags = ["-C", "link-arg=-Wl,--allow-multiple-definition"]
 
