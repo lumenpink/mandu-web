@@ -1698,6 +1698,8 @@ checksum = "4050469837a6ff301cd14c1f8f24f88549e6d548f24f64e2148eb0f72cebc51f"
 [[package]]
 name = "mandu-mobile"
 version = "0.1.0-dev.9"
+source = "sparse+https://gambi.2lp.in/api/packages/lumen/cargo/"
+checksum = "ad661c053f0e55dc8e573de5837827060a3a457a53894510cd23df8322da34a3"
 dependencies = [
  "async-trait",
  "chrono",
