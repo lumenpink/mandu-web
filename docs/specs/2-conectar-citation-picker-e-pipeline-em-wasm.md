@@ -28,3 +28,13 @@ Para garantir paridade total entre Desktop, Terminal, Mobile e Web:
   Natasha nunca verá falhas de linkagem de headers C (`stdio.h`, `sqlite3.c`) na compilação do WebAssembly, pois as flags de feature isolam rigorosamente o `storage-local`.
 - **Paridade Declarativa:**
   A mesma interface `WebApp` / `App` funciona tanto no Android quanto na Web, garantindo que novos botões e seletores estejam automaticamente sincronizados.
+
+## 4. Validação e Quality Gate
+- `cargo check --target wasm32-unknown-unknown`: 100% aprovado sem erros de compilação ou dependências C.
+- `cargo fmt --check`: 0 desvios de formatação.
+- `cargo clippy --all-targets -- -D warnings`: 0 warnings.
+- `cargo test --test web_citation_and_pipeline_spec`: 4 testes aprovados (esteira Joaju em WASM puro, integração de picker e inserção com `@citekey`, tratamento de notas sem frontmatter e buffers vazios).
+- Suíte completa nativa (7 testes) passando.
+
+## 5. Encerramento e Conclusão do Roadmap Geral
+Ticket #2 concluído com êxito na Fase 8. Finaliza o roadmap de unificação de citações e esteira Joaju através de todos os subprojetos do Mandu (`mandu-core`, `mandu-tui`, `mandu-server`, `mandu-gui`, `mandu-mobile` e `mandu-web`).
