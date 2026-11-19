@@ -37,4 +37,4 @@ Para garantir paridade total entre Desktop, Terminal, Mobile e Web:
 - Suíte completa nativa (7 testes) passando.
 
 ## 5. Encerramento e Conclusão do Roadmap Geral
-Ticket #2 concluído com êxito na Fase 8. Finaliza o roadmap de unificação de citações e esteira Joaju através de todos os subprojetos do Mandu (`mandu-core`, `mandu-tui`, `mandu-server`, `mandu-gui`, `mandu-mobile` e `mandu-web`).
+Ticket #2 concluído com êxito na Fase 9. Todas as interfaces e módulos do ecossistema Mandu (`mandu-core`, `mandu-tui`, `mandu-server`, `mandu-gui`, `mandu-mobile` e `mandu-web`) operam agora com suporte unificado a coleções de citações e esteira de renderização Joaju.
