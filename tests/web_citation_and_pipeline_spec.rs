@@ -57,7 +57,8 @@ ref_collections:
   - Medicina
 ---
 Redigindo no navegador:
-".to_string();
+"
+    .to_string();
 
     state.open_citation_picker();
     assert!(state.show_citation_modal);
